@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/imagetracerjs.d.ts","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/exportcontrols.tsx","./src/components/modeselector.tsx","./src/components/previewworkspace.tsx","./src/components/resizecontrols.tsx","./src/components/uploadzone.tsx","./src/constants/presets.ts","./src/utils/imageprocessing.ts"],"version":"5.7.3"}
